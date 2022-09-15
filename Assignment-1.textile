@@ -2,10 +2,11 @@ By Ricardo Abrams
 
 Game Title: Tales At Worlds End
 
-Pitch: At Worlds End will be a 2D game with a focus on the story it will follow 4 protagonist and their stories during the end of the world. the combat will be turn based like Final Fantasy. Story will follow 
-- 1st path will follow the player (a teenager probably 15) struggling to accept the end of everything he knows.
-- 2nd path will follow the player and a deuteragonist (boy and girl in their 20s) making their way through a broken world in order to meet each other before the world ends. 
-- 3rd path will follow a scientist (old man late 50s) trying his best to find a way to prevent the end.
-- 4th path will be unlocked upon completion of 3 previous routes and will follow all the protagonist journeying together to destroy the force that threatens to destroy the world. 
+Pitch: 
+- At Worlds End will be a 2D game with a focus on the story it will follow 2 protagonist and their story. the story will follow the protagonist and deuteragonist making their way through world in order to meet each other one last time before the end of the world they have 3 weeks to do this they'll have to overcome obstacles and crazy enemies. 
+- Combat will be turn based much like Final Fantasy and by making your way through different environments and defeating monsters you'll receive points to sink into a skill tree adding to both players skills sets. depending on the character chooses the you'll be able to choose between a heavy melee based fighter and a agile range based fighter. 
 
-Why- I love JRPGs and the stories presented in them so I want to create something similar  
+
+Why:
+- JRPGs are my favorite genre 
+- I want to make a heavy story based game
